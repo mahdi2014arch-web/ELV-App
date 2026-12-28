@@ -20,6 +20,7 @@ jobs:
 
       - name: Build EXE
         run: pyinstaller --onefile --windowed Passive_Cabling_Pro.py
+        
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
         with:
